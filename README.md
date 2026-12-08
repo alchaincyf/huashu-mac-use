@@ -300,3 +300,5 @@ Three ideas that make it different from pure-vision computer use:
 **Install**: `npx skills add alchaincyf/huashu-mac-use`, then `bash scripts/build.sh` once (needs Xcode Command Line Tools). Recommended: `npm install -g agent-desktop` (uses the same terminal permissions; optional, the skill falls back to its own kernel). Grant Screen Recording and Accessibility to *the terminal app you run the agent in*.
 
 Model-native computer use will probably overtake this in a few months. Until then, here is something that works today.
+
+**花叔的其他作品**：[Bird Album 鸟类图鉴](https://birdalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-huashu-mac-use)，世界上每一种鸟一张插画 · [Sea Album 海洋生物图鉴](https://seaalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-huashu-mac-use)，按颜色和类别认海洋生物 · [全部作品](https://www.huasheng.ai/works/?utm_source=github&utm_medium=readme&utm_campaign=footer-huashu-mac-use)
